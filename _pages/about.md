@@ -21,57 +21,64 @@ My name is Liu Tong, a fourth-year PhD student in Institute of Information Engin
 
 My current research interests mainly focus on **AI security** and **software security**, with particular attention to their intersection and exploring security issues within the AI software ecosystem. My work has been published in top-tier academic and industry conferences and journals such as **CCS, USENIX Security, NDSS, TOSEM, and BlackHat**.
 
-Besides research, I like LPE, RCE, sandbox escape. I am an independent bug hunter who has discovered hundreds of vulnerabilities in both open-source and closed-source software, earning acknowledgments from leading tech companies including **Apple, Google, Microsoft, Nvidia, AWS, Alibaba, Baidu, and Huawei**. 
+Besides research, I love breaking things: RCE, LPE, sandbox escape, and more. I am an independent bug hunter who has discovered hundreds of vulnerabilities in both open-source and closed-source software, earning acknowledgments from leading tech companies including **Apple, Google, Microsoft, Nvidia, AWS, Alibaba, Baidu, and Huawei**. 
 
-# 🔥 News
-- *2026.09*: &nbsp;🎉🎉 My talk got accepted by **SAS 2026**. 
-- *2025.12*: &nbsp;🎉🎉 One paper accepted by **USENIX Security 2026**. 
-- *2025.06*: &nbsp;🎉🎉 I'll present my research as an *invited speaker* in **ISSTA LLMSC workshop**. 
-- *2024.07*: &nbsp;🎉🎉 One paper accepted by **CCS 2024**. 
-- *2024.05*: &nbsp;🎉🎉 One paper accepted by **USENIX Security 2024**. 
-- *2024.01*: &nbsp;🎉🎉 Our talk got accepted by **BlackHat Asia 2024**. 
+# News
+- *2026.09*: &nbsp;My talk got accepted by **SAS 2026**. 
+- *2025.12*: &nbsp;One paper accepted by **USENIX Security 2026**. 
+- *2025.06*: &nbsp;I'll present my research as an *invited speaker* in **ISSTA LLMSC workshop**. 
+- *2024.07*: &nbsp;One paper accepted by **CCS 2024**. 
+- *2024.05*: &nbsp;One paper accepted by **USENIX Security 2024**. 
+- *2024.01*: &nbsp;Our talk got accepted by **BlackHat Asia 2024**. 
 
-# 📝 Publications 
+# Publications 
 
-- **The Art of Hide and Seek: Making Pickle-Based Model Supply Chain Poisoning Stealthy Again** [[PDF](/papers/sec26cycle1-final822.pdf)] [[Code](https://github.com/Lyutoon/PickleCloak)]  
+- **The Art of Hide and Seek: Making Pickle-Based Model Supply Chain Poisoning Stealthy Again**  
   <u>Tong Liu</u>, Guozhu Meng, Peng Zhou, Zizhuang Deng, Shuaiyin Yao, Kai Chen.  
-  *USENIX Security Symposium (**Security**), 2026* (<span style="color:#B00C00">CCF-A</span>)   
+  *USENIX Security Symposium (**Security**), 2026* <span class="ccf">CCF-A</span>  
+  [PDF](/papers/sec26cycle1-final822.pdf) [Code](https://github.com/Lyutoon/PickleCloak)
 
-- **Demystifying RCE Vulnerabilities in LLM-Integrated Apps**  [[PDF](/papers/LLMSmith-CCS.pdf)] [[Code](https://github.com/LLMSmith/LLMSmith)]  
+- **Demystifying RCE Vulnerabilities in LLM-Integrated Apps**  
   <u>Tong Liu</u>, Zizhuang Deng, Guozhu Meng, Yuekang Li, Kai Chen.  
-  *ACM Conference on Computer and Communications Security (**CCS**), 2024* (<span style="color:#B00C00">CCF-A</span>)   
+  *ACM Conference on Computer and Communications Security (**CCS**), 2024* <span class="ccf">CCF-A</span>  
+  [PDF](/papers/LLMSmith-CCS.pdf) [Code](https://github.com/LLMSmith/LLMSmith)
 
-- **Making Them Ask and Answer: Jailbreaking Large Language Models in Few Queries via Disguise and Reconstruction**  [[PDF](/papers/usenixsecurity24-liu-tong-3.pdf)] [[Code](https://github.com/LLM-DRA/DRA)] [[Video](https://www.youtube.com/watch?v=_hXBL_Wj_RM&t=3s)]  
+- **Making Them Ask and Answer: Jailbreaking Large Language Models in Few Queries via Disguise and Reconstruction**  
   <u>Tong Liu</u>, Yingjie Zhang, Zhe Zhao, Yinpeng Dong, Guozhu Meng, Kai Chen.  
-  *USENIX Security Symposium (**Security**), 2024* (<span style="color:#B00C00">CCF-A</span>)   
+  *USENIX Security Symposium (**Security**), 2024* <span class="ccf">CCF-A</span>  
+  [PDF](/papers/usenixsecurity24-liu-tong-3.pdf) [Code](https://github.com/LLM-DRA/DRA) [Video](https://www.youtube.com/watch?v=_hXBL_Wj_RM&t=3s)
 
-- **LLM4Shell: Discovering and Exploiting RCE Vulnerabilities in Real-World LLM-Integrated Frameworks and Apps**  [[Slides](/papers/bh-asia-2024-llm4shell-2.pdf)] [[Video](https://www.youtube.com/watch?v=LcLrG_4i19E)]  
+- **LLM4Shell: Discovering and Exploiting RCE Vulnerabilities in Real-World LLM-Integrated Frameworks and Apps**  
   <u>Tong Liu</u>, Yuekang Li, Zizhuang Deng, Guozhu Meng, Kai Chen.  
-  *BlackHat Asia, 2024*
+  *BlackHat Asia, 2024*  
+  [Slides](/papers/bh-asia-2024-llm4shell-2.pdf) [Video](https://www.youtube.com/watch?v=LcLrG_4i19E)
 
-- **Implementation Bugs as Attacks: Adversarial Neuron Fuzzing and Supply-Chain Backdoors** (To be appeared)   
-  Zizhuang Deng, Yiying Shan, Sanchuan Chen, Guozhu Meng, Qingxin Wang, Xueqing Zhang, <u>Tong Liu</u>.
-  *ACM Conference on Computer and Communications Security (**CCS**), 2026* (<span style="color:#B00C00">CCF-A</span>)
+- **Implementation Bugs as Attacks: Adversarial Neuron Fuzzing and Supply-Chain Backdoors**  
+  Zizhuang Deng, Yiying Shan, Sanchuan Chen, Guozhu Meng, Qingxin Wang, Xueqing Zhang, <u>Tong Liu</u>.  
+  *ACM Conference on Computer and Communications Security (**CCS**), 2026* <span class="ccf">CCF-A</span>
 
-- **Bleeding Pathways: Vanishing Discriminability in LLM Hidden States Fuels Jailbreak Attacks**  [[PDF](https://www.ndss-symposium.org/wp-content/uploads/2026-f4-paper.pdf)]  
+- **Bleeding Pathways: Vanishing Discriminability in LLM Hidden States Fuels Jailbreak Attacks**  
   Yingjie Zhang, <u>Tong Liu</u>, Zhe Zhao, Guozhu Meng, Kai Chen.  
-  *The Network and Distributed System Security Symposium (**NDSS**), 2026* (<span style="color:#B00C00">CCF-A</span>)
+  *The Network and Distributed System Security Symposium (**NDSS**), 2026* <span class="ccf">CCF-A</span>  
+  [PDF](https://www.ndss-symposium.org/wp-content/uploads/2026-f4-paper.pdf)
 
-- **Differential Testing of Cross Deep Learning Framework APIs: Revealing Inconsistencies and Vulnerabilities**  [[PDF](https://www.usenix.org/system/files/usenixsecurity23-deng-zizhuang.pdf)] [[Slides](https://www.usenix.org/system/files/sec23_slides_deng-zizhuang.pdf)] [[Video](https://www.youtube.com/watch?v=-Nh8eu9bVGw)]  
+- **Differential Testing of Cross Deep Learning Framework APIs: Revealing Inconsistencies and Vulnerabilities**  
   Zizhuang Deng, Guozhu Meng, Kai Chen, <u>Tong Liu</u>, Lu Xiang, Chunyang Chen.  
-  *USENIX Security Symposium (**Security**), 2023* (<span style="color:#B00C00">CCF-A</span>)
+  *USENIX Security Symposium (**Security**), 2023* <span class="ccf">CCF-A</span>  
+  [PDF](https://www.usenix.org/system/files/usenixsecurity23-deng-zizhuang.pdf) [Slides](https://www.usenix.org/system/files/sec23_slides_deng-zizhuang.pdf) [Video](https://www.youtube.com/watch?v=-Nh8eu9bVGw)
 
-- **Attack as Detection: Using Adversarial Attack Methods to Detect Abnormal Examples**  [[PDF](/papers/TOSEM23)]  
+- **Attack as Detection: Using Adversarial Attack Methods to Detect Abnormal Examples**  
   Zhe Zhao, Guangke Chen, <u>Tong Liu</u>, Taishan Li, Fu Song, Jingyi Wang, Jun Sun.  
-  *ACM Transactions on Software Engineering and Methodology (**TOSEM**)* (<span style="color:#B00C00">CCF-A</span>)
+  *ACM Transactions on Software Engineering and Methodology (**TOSEM**)* <span class="ccf">CCF-A</span>  
+  [PDF](/papers/TOSEM23.pdf)
 
-# 🎖 Honors and Awards
+# Honors and Awards
 
-## 🛡️ Bug Bounty & Security Research
+## Bug Bounty & Security Research
 - **CVEs, Bug Bounty and Acknowledgements** from leading tech companies including Apple, Microsoft, Alibaba, Google, Nvidia, Huawei, and Baidu etc.
-- Discovered and reported **40+ CVEs** in AI infrastructures (Deep learning libraries, LLM-integrated frameworks, etc.)
+- Discovered and reported **50+ CVEs** in AI infrastructures (Deep learning libraries, LLM-integrated frameworks, etc.)
 
-## 🏆 Selected CTF & AI Competitions
+## Selected CTF & AI Competitions
 
 | Achievement | Team |
 |:------------|-----:|
@@ -91,14 +98,14 @@ Besides research, I like LPE, RCE, sandbox escape. I am an independent bug hunte
 | **7th Place**, 0CTF 2021 Final |  Nu1L |
 | **7th Place**, DEFCON CTF 2021 Final |  Nu1L |
 
-# 📖 Educations
+# Educations
 - *2023.09 - now*, Ph.D, Institute of Information Engineering, Chinese Academy of Sciences; School of Cyber Security, University of Chinese Academy of Sciences.
 - *2019.09 - 2023.06*, ShanghaiTech University, SIST. 
 
-# 💬 Academic Service
+# Academic Service
 - Sub-Reviewer: CCS (2024, 2025), USENIX Security (2025, 2027), ACSAC (2024), WWW (2025), SaTML (2025)
 
-# 🎤 Invited Talks
+# Invited Talks
 - *2026.10*, PickleCloak, **Kaspersky, Security Analyst Summit, 2026**
 - *2025.06*, Invited speaker, **ISSTA LLMSC workshop 2025**.
 - *2025.03*, LLM Security, **Aliyun WhiteHat Conference 2025**.

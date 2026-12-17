@@ -1,0 +1,466 @@
+/* ==========================================================================
+   Custom visual theme — editorial academic with subtle hacker accents
+   ========================================================================== */
+
+$ink-custom: #1f2328;
+$muted-custom: #667085;
+$accent-custom: #1f4e79;
+$accent-custom-hover: #163a5c;
+$hairline-custom: #e7e9ec;
+$mono-custom: "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+
+/* ---------- Base typography ---------- */
+
+body {
+  color: $ink-custom;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.7;
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Layout widths ---------- */
+
+@media (min-width: 80em) {
+  #main,
+  .masthead__inner-wrap {
+    max-width: 964px;
+  }
+}
+
+/* ---------- Masthead / navigation ---------- */
+
+.masthead {
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom: 1px solid $hairline-custom;
+  -webkit-backdrop-filter: saturate(180%) blur(8px);
+          backdrop-filter: saturate(180%) blur(8px);
+}
+
+.masthead__inner-wrap {
+  padding: 0.5em 1em;
+}
+
+.greedy-nav {
+  background: transparent;
+}
+
+.greedy-nav a {
+  margin: 0 0.85rem;
+  padding: 0.45rem 0;
+  font-family: $mono-custom;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $muted-custom;
+  transition: color 0.15s ease;
+}
+
+.greedy-nav a:hover {
+  color: $accent-custom;
+}
+
+.greedy-nav .visible-links li:first-child a {
+  margin-left: 0;
+}
+
+.masthead__menu-home-item a {
+  color: $ink-custom;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  font-size: 0.82rem;
+}
+
+.greedy-nav button {
+  background-color: $accent-custom;
+}
+
+/* ---------- Sidebar ---------- */
+
+.sidebar {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+@media (min-width: 57.8125em) {
+  .sidebar {
+    width: 160px;
+    margin-right: 0;
+  }
+}
+
+.profile_box {
+  align-items: flex-start;
+}
+
+.author__avatar img {
+  max-width: 150px;
+  min-width: 96px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.author__content {
+  line-height: 1.4;
+}
+
+.sidebar .author__name {
+  margin: 18px 0 8px;
+  font-size: 1.35rem;
+  letter-spacing: 0.01em;
+  color: $ink-custom;
+}
+
+.sidebar .author__bio {
+  margin: 0 0 16px;
+  color: $muted-custom;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.sidebar .author__urls {
+  padding-top: 14px;
+  border-top: 1px solid $hairline-custom;
+}
+
+.sidebar .author__urls li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #4b5563;
+  white-space: normal;
+}
+
+.sidebar .author__urls li:last-child {
+  margin-bottom: 0;
+}
+
+.sidebar .author__urls li a {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  font-family: $mono-custom;
+  font-size: 0.84rem;
+  letter-spacing: 0.01em;
+  color: #4b5563;
+}
+
+.sidebar .author__urls li a:hover {
+  color: $accent-custom;
+  text-decoration: none;
+}
+
+.sidebar .author__urls li i {
+  width: 1.5em;
+  margin-right: 7px;
+  font-size: 0.95em;
+  color: $accent-custom;
+  text-align: center;
+}
+
+@media (max-width: 57.8124em) {
+  .profile_box {
+    flex-wrap: wrap;
+    row-gap: 10px;
+  }
+
+  .author__avatar {
+    flex: 0 0 75px;
+    width: 75px;
+  }
+
+  .author__avatar img {
+    max-width: 75px;
+    min-width: 75px;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .author__content {
+    flex: 1 1 0;
+    min-width: 0;
+    padding-left: 14px;
+  }
+
+  .sidebar .author__name {
+    margin: 0 0 6px;
+    font-size: 1.3rem;
+  }
+
+  .author__bio {
+    margin: 0;
+  }
+
+  .author__urls-wrapper {
+    display: block;
+    flex-basis: 100%;
+    margin-left: 0;
+  }
+
+  .author__urls_sm {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 4px;
+    padding: 0;
+    font-size: 1.05rem;
+  }
+
+  .author__urls_sm a {
+    color: #4b5563;
+  }
+
+  .author__urls_sm a:hover {
+    color: $accent-custom;
+    text-decoration: none;
+  }
+}
+
+/* ---------- Main content ---------- */
+
+@media (min-width: 57.8125em) {
+  .page {
+    float: none;
+    width: auto;
+    max-width: 740px;
+    margin-left: 192px;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .page .page__inner-wrap {
+    clear: none;
+  }
+}
+
+.page__content {
+  color: $ink-custom;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+.page__content p,
+.page__content li,
+.page__content dl {
+  font-size: 1em;
+}
+
+.page__content p {
+  margin: 0 0 0.85em;
+}
+
+.page__content > p:nth-of-type(2) {
+  font-size: 1.08em;
+  line-height: 1.68;
+}
+
+.page__content ul {
+  padding-inline-start: 1.1em;
+}
+
+.page__content li {
+  margin-bottom: 0.35em;
+}
+
+.page__content li > p {
+  margin-bottom: 0;
+}
+
+.page__content a {
+  color: $accent-custom;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(31, 78, 121, 0.28);
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.page__content a:hover {
+  color: $accent-custom-hover;
+  border-bottom-color: $accent-custom-hover;
+  text-decoration: none;
+}
+
+.page__content u {
+  border-bottom: none;
+  font-weight: 700;
+}
+
+.page__content h1 {
+  margin: 1.5em 0 0.7em;
+  padding-bottom: 0.35em;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: $ink-custom;
+  border-bottom: 1px solid $hairline-custom;
+}
+
+.page__content h1:first-of-type {
+  margin-top: 1.3em;
+}
+
+.page__content h2 {
+  margin: 1.25em 0 0.55em;
+  font-family: $mono-custom;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: $accent-custom;
+}
+
+/* ---------- News ---------- */
+
+#news + ul {
+  margin-top: 0.95em;
+  margin-bottom: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+#news + ul > li:last-child {
+  margin-bottom: 0;
+}
+
+#news + ul > li {
+  margin-bottom: 0.55em;
+  line-height: 1.6;
+}
+
+
+/* ---------- Publications ---------- */
+
+#publications + ul {
+  margin-top: 1.1em;
+  margin-bottom: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+#publications + ul > li:last-child {
+  margin-bottom: 0;
+}
+
+#publications + ul > li {
+  position: relative;
+  margin: 0 0 1.1em;
+  padding-left: 1.15em;
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+#publications + ul > li::before {
+  content: "";
+  position: absolute;
+  top: 0.6em;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 1px;
+  background: $accent-custom;
+}
+
+#publications + ul > li strong {
+  color: $ink-custom;
+  font-weight: 700;
+}
+
+#publications + ul > li em {
+  font-style: italic;
+  color: #5b6470;
+}
+
+#publications + ul > li em strong {
+  color: #374151;
+  font-weight: 700;
+}
+
+.page__content .ccf {
+  display: inline-block;
+  margin-left: 0.35em;
+  padding: 0.06em 0.5em;
+  border: 1px solid #dfe4ea;
+  border-radius: 999px;
+  font-family: $mono-custom;
+  font-size: 0.7em;
+  letter-spacing: 0.04em;
+  color: #7b8694;
+  white-space: nowrap;
+  vertical-align: 0.06em;
+}
+
+#publications + ul > li a {
+  display: inline-block;
+  margin: 0.2em 0.35em 0 0;
+  padding: 0.13em 0.55em;
+  border: 1px solid #d7dde4;
+  border-radius: 4px;
+  font-family: $mono-custom;
+  font-size: 0.68em;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: $accent-custom;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+#publications + ul > li a:hover {
+  background: $accent-custom;
+  border-color: $accent-custom;
+  color: #fff;
+}
+
+/* ---------- Honors / compact CTF list ---------- */
+
+table {
+  display: block;
+  width: 100%;
+  max-width: none;
+  margin: 0.8em 0 1.2em;
+  font-size: 0.84rem;
+}
+
+thead {
+  display: none;
+}
+
+tbody {
+  display: block;
+}
+
+tr {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  column-gap: 1em;
+  padding: 0.36em 0;
+  border-bottom: 1px solid #eef0f2;
+}
+
+td {
+  display: block;
+  padding: 0;
+  border-bottom: none;
+  color: #4b5563;
+}
+
+td:last-child {
+  font-family: $mono-custom;
+  font-size: 0.76em;
+  color: $muted-custom;
+  text-align: right;
+}
+
+@media (min-width: 57.8125em) {
+  tbody {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2.4em;
+  }
+}
